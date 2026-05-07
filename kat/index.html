@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scrapbook Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav class="navbar">
+    <div class="logo">MyPortfolio</div>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="about.html">About Me</a></li>
+      <li><a href="skill.html">Skills</a></li>
+    </ul>
+
+    <!-- HAMBURGER -->
+    <div class="menu-toggle" id="menu-toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+
+  <div class="paper-stack">
+    <div class="paper layer1"></div>
+    <div class="paper layer2"></div>
+
+    <div class="paper main hero-content">
+      <h1>Hi, I'm Katrina Mae Patricio 👋</h1>
+      <p>
+        but you may call me Kat. I am currently a second-year college student. I am a cheerful and friendly person who enjoys being around others. At the same time, I carry myself in a proper and respectful way. I value having a positive attitude and treating people with kindness. As a student, I am doing my best to learn, grow, and prepare for my future.
+      </p>
+      <a href="know.html" class="btn">know me more</a>
+    </div>
+  </div>
+
+  <div class="hero-image">
+    <div class="photo-frame">
+      <img src="pics/1.jpeg" alt="My Photo">
+      <div class="tape"></div>
+      <span class="sticker star">⭐</span>
+      <span class="sticker heart">💖</span>
+    </div>
+  </div>
+
+</section>
+
+<!-- SOCIALS -->
+<section id="socials" class="socials">
+  <h2>Connect With Me</h2>
+
+  <div class="social-links">
+    <a href="https://www.tiktok.com/@katycutie?_r=1&_d=secCgYIASAHKAESPgo8nK%2BYcMNCyjrxYUMvo8qC6HVK1Z8NCL8QjC86EGsOeMx6BcKvWG7gy3UyXzH8swroOf%2FT6mNHc00rAze0GgA%3D&_svg=1&checksum=a5a80f2f75d64c5f3f7bb21dbb2821d156cd0ebdd3c1fef0992208ec2408a455&item_author_type=1&reflow_sign_scene=7&rgssign=8.1.OhGBYsWWYIlCXOHKeAAWsg&sec_uid=MS4wLjABAAAAa-5C7RbwOp5rH6gXDNxCuqM6hvtj-sWT-lbVZE_uew55kTZcEwrFGClx4K7KTP7A&sec_user_id=MS4wLjABAAAAa-5C7RbwOp5rH6gXDNxCuqM6hvtj-sWT-lbVZE_uew55kTZcEwrFGClx4K7KTP7A&share_app_id=1180&share_author_id=7207609785846645761&share_link_id=FE8B87F1-E042-45C7-944D-47D7520AA09C&share_region=PH&share_scene=1&sharer_language=en&social_share_type=4&source=h5_t&timestamp=1778047488&tt_from=copy&u_code=e6kda2ije60lhj&ug_btm=b8727%2Cb0&user_id=7207609785846645761&utm_campaign=client_share&utm_medium=ios&utm_source=copy" class="social-card">🌐 tiktok</a>
+    <a href="https://www.facebook.com/katrina.patricio.899808" class="social-card">📘 Facebook</a>
+    <a href="https://www.instagram.com/ktrnptricio" class="social-card">📸 Instagram</a>
+    
+  </div>
+</section>
+
+<script>
+  const toggle = document.getElementById("menu-toggle");
+  const nav = document.querySelector(".nav-links");
+
+  toggle.onclick = () => {
+    nav.classList.toggle("active");
+    toggle.classList.toggle("open");
+  };
+</script>
+
+</body>
+</html>

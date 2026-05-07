@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery</title>
+  <link rel="stylesheet" href="gallery.css">
+</head>
+<body>
+
+
+<!-- FLOATING STICKERS -->
+<div class="sticker star">⭐</div>
+<div class="sticker heart">💖</div>
+<div class="sticker flower">🌸</div>
+<div class="sticker spark">✨</div>
+
+
+<header>
+  <nav class="navbar">
+
+    <div class="logo">MyPortfolio</div>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About Me</a></li>
+      <li><a href="skill.html">Skills</a></li>
+    </ul>
+
+    <div class="menu-toggle" id="menu-toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+  </nav>
+</header>
+
+
+<!-- TITLE -->
+<section class="gallery-title">
+  <h1>My Gallery</h1>
+  <p>Portrait Collection</p>
+</section>
+
+
+<!-- GALLERY -->
+<section class="gallery-container">
+
+  <div class="gallery-item">
+    <img src="pics/2.jpeg" alt="">
+  </div>
+
+  <div class="gallery-item">
+    <img src="pics/5.jpeg" alt="">
+  </div>
+
+  <div class="gallery-item">
+    <img src="pics/6.jpeg" alt="">
+  </div>
+
+  <div class="gallery-item">
+    <img src="pics/13.jpeg" alt="">
+  </div>
+
+  <div class="gallery-item">
+    <img src="pics/9.jpeg" alt="">
+  </div>
+
+
+
+</section>
+
+
+<!-- PAGINATION -->
+<div class="pagination">
+  <a href="gallery.html">1</a>
+  <a href="gallery2.html"class="active">2</a>
+  <a href="gallery3.html">3</a>
+  <a href="gallery4.html">4</a>
+</div>
+
+
+<!-- IMAGE POPUP -->
+<div class="popup" id="popup">
+
+  <span class="close-btn">&times;</span>
+
+  <img id="popup-img">
+
+</div>
+
+
+<script>
+
+const toggle = document.getElementById("menu-toggle");
+const nav = document.querySelector(".nav-links");
+
+toggle.onclick = ()=>{
+
+  nav.classList.toggle("active");
+  toggle.classList.toggle("open");
+
+};
+
+
+
+// POPUP
+const popup = document.getElementById("popup");
+const popupImg = document.getElementById("popup-img");
+const closeBtn = document.querySelector(".close-btn");
+
+const galleryImages =
+document.querySelectorAll(".gallery-item img");
+
+let currentIndex = 0;
+
+
+// OPEN
+galleryImages.forEach((img,index)=>{
+
+  img.addEventListener("click",()=>{
+
+    popup.style.display = "flex";
+    popupImg.src = img.src;
+
+    currentIndex = index;
+
+  });
+
+});
+
+
+// CLOSE
+closeBtn.onclick = ()=>{
+
+  popup.style.display = "none";
+
+};
+
+
+// SWIPE
+let startX = 0;
+
+
+popup.addEventListener("touchstart",(e)=>{
+
+  startX = e.touches[0].clientX;
+
+});
+
+
+popup.addEventListener("touchend",(e)=>{
+
+  let endX =
+  e.changedTouches[0].clientX;
+
+
+  // LEFT
+  if(startX-endX > 50){
+
+    currentIndex++;
+
+    if(currentIndex >= galleryImages.length){
+
+      currentIndex = 0;
+
+    }
+
+    popupImg.src =
+    galleryImages[currentIndex].src;
+
+  }
+
+
+  // RIGHT
+  if(endX-startX > 50){
+
+    currentIndex--;
+
+    if(currentIndex < 0){
+
+      currentIndex =
+      galleryImages.length-1;
+
+    }
+
+    popupImg.src =
+    galleryImages[currentIndex].src;
+
+  }
+
+});
+
+
+</script>
+
+</body>
+</html>

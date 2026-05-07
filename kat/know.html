@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scrapbook Portfolio</title>
+
+  <link rel="stylesheet" href="know.css">
+
+  <!-- Cute fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Dancing+Script:wght@500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+  <nav class="navbar">
+    <div class="logo">MyPortfolio</div>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="about.html">About Me</a></li>
+      <li><a href="skill.html">Skills</a></li>
+    </ul>
+
+    <div class="menu-toggle" id="menu-toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+</header>
+
+<section class="tablet-section">
+
+  <!-- GALLERY -->
+  <div class="tablet-card">
+    <div class="tablet-text">
+      <h2>📸 Gallery</h2>
+      <p>
+        A collection of my <span class="highlight">favorite memories</span>, photos, and moments that I’ve captured over time.
+        Each one tells a story filled with <span class="highlight">emotion</span>, people, and unforgettable experiences.
+      </p>
+      <a href="gallery.html" class="tablet-btn">View Gallery</a>
+    </div>
+
+    <div class="tablet-image emoji-box">📷✨</div>
+  </div>
+
+  <!-- ABOUT -->
+  <div class="tablet-card reverse">
+    <div class="tablet-text">
+      <h2>💖 About Me</h2>
+      <p>
+        Learn more about my <span class="highlight">personality</span>, background, and what inspires me every day.
+        My journey is shaped by <span class="highlight">growth, experiences, and emotions</span>.
+      </p>
+      <a href="about.html" class="tablet-btn">Know Me More</a>
+    </div>
+
+    <div class="tablet-image emoji-box">🌸💕
+
+    </div>
+  </div>
+
+  <!-- SKILLS -->
+  <div class="tablet-card">
+    <div class="tablet-text">
+      <h2>✨ Skills</h2>
+      <p>
+        Creativity, communication, and problem-solving skills developed through learning and life experiences.
+      </p>
+      <a href="skill.html" class="tablet-btn">See Skills</a>
+    </div>
+
+    <div class="tablet-image emoji-box">🎨💡</div>
+  </div>
+
+</section>
+
+<script>
+const toggle = document.getElementById("menu-toggle");
+const nav = document.querySelector(".nav-links");
+
+toggle.onclick = () => {
+  nav.classList.toggle("active");
+  toggle.classList.toggle("open");
+};
+</script>
+
+</body>
+</html>

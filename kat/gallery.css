@@ -1,0 +1,478 @@
+/* RESET */
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Poppins,sans-serif;
+}
+
+
+/* COLORS */
+:root{
+
+  --pink-50:#FFE4EC;
+  --pink-100:#FFBBD0;
+  --pink-200:#FF8FB1;
+
+  --paper:#fffafc;
+  --text-dark:#2B2B2B;
+
+}
+
+
+/* BODY */
+body{
+
+  background:var(--pink-50);
+  color:var(--text-dark);
+
+}
+
+
+/* NAVBAR */
+.navbar{
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  background:var(--pink-100);
+
+  padding:15px;
+
+  margin:10px;
+
+  border-radius:0 0 20px 20px;
+
+  position:relative;
+
+  z-index:1000;
+
+}
+
+
+.logo{
+
+  position:absolute;
+  left:20px;
+  font-weight:bold;
+
+}
+
+
+/* LINKS */
+.nav-links{
+
+  list-style:none;
+
+  display:flex;
+
+  gap:40px;
+
+}
+
+
+.nav-links a{
+
+  text-decoration:none;
+
+  color:var(--text-dark);
+
+  font-weight:600;
+
+  padding:8px 16px;
+
+  border-radius:20px;
+
+  transition:.3s;
+
+}
+
+
+.nav-links a:hover{
+
+  background:var(--pink-200);
+
+  color:white;
+
+  box-shadow:
+  0 0 10px var(--pink-200),
+  0 0 20px var(--pink-200);
+
+}
+
+
+/* MENU */
+.menu-toggle{
+
+  width:35px;
+  height:25px;
+
+  position:absolute;
+  right:20px;
+
+  display:none;
+
+  cursor:pointer;
+
+}
+
+
+.menu-toggle span{
+
+  display:block;
+
+  width:100%;
+  height:4px;
+
+  background:var(--text-dark);
+
+  margin:5px 0;
+
+  border-radius:5px;
+
+  transition:.4s;
+
+}
+
+
+.menu-toggle.open span:nth-child(1){
+
+  transform:
+  rotate(45deg)
+  translate(5px,6px);
+
+}
+
+
+.menu-toggle.open span:nth-child(2){
+
+  opacity:0;
+
+}
+
+
+.menu-toggle.open span:nth-child(3){
+
+  transform:
+  rotate(-45deg)
+  translate(7px,-7px);
+
+}
+
+
+/* TITLE */
+.gallery-title{
+
+  text-align:center;
+
+  margin:40px 0 20px;
+
+}
+
+
+.gallery-title h1{
+
+  font-size:40px;
+  margin-bottom:10px;
+
+}
+
+
+.gallery-title p{
+
+  opacity:.7;
+
+}
+
+
+/* GALLERY */
+.gallery-container{
+
+  display:grid;
+
+  grid-template-columns:
+  repeat(auto-fit,minmax(220px,1fr));
+
+  gap:20px;
+
+  padding:20px;
+
+}
+
+
+/* ITEMS */
+.gallery-item{
+
+  background:var(--paper);
+
+  padding:10px;
+
+  border-radius:15px;
+
+  box-shadow:
+  0 8px 15px rgba(0,0,0,.1);
+
+  transform:rotate(-2deg);
+
+  transition:.3s;
+
+  cursor:pointer;
+
+}
+
+
+.gallery-item:nth-child(even){
+
+  transform:rotate(2deg);
+
+}
+
+
+.gallery-item:hover{
+
+  transform:
+  scale(1.05)
+  rotate(0);
+
+}
+
+
+.gallery-item img{
+
+  width:100%;
+
+  height:250px;
+
+  object-fit:cover;
+
+  border-radius:10px;
+
+}
+
+
+/* PAGINATION */
+.pagination{
+
+  display:flex;
+
+  justify-content:center;
+
+  gap:10px;
+
+  margin:30px 0 50px;
+
+}
+
+
+.pagination a{
+
+  text-decoration:none;
+
+  background:var(--pink-100);
+
+  color:var(--text-dark);
+
+  padding:10px 15px;
+
+  border-radius:10px;
+
+}
+
+
+.pagination .active{
+
+  background:var(--pink-200);
+
+  color:white;
+
+}
+
+
+/* POPUP */
+.popup{
+
+  position:fixed;
+
+  inset:0;
+
+  background:
+  rgba(0,0,0,.85);
+
+  display:none;
+
+  justify-content:center;
+
+  align-items:center;
+
+  z-index:5000;
+
+}
+
+
+.popup img{
+
+  width:90%;
+
+  max-width:600px;
+
+  border-radius:20px;
+
+  animation:zoom .3s;
+
+}
+
+
+.close-btn{
+
+  position:absolute;
+
+  top:30px;
+  right:40px;
+
+  color:white;
+
+  font-size:40px;
+
+  cursor:pointer;
+
+}
+
+
+@keyframes zoom{
+
+  from{
+
+    transform:scale(.5);
+    opacity:0;
+
+  }
+
+  to{
+
+    transform:scale(1);
+    opacity:1;
+
+  }
+
+}
+
+
+/* STICKERS */
+.sticker{
+
+  position:fixed;
+
+  font-size:35px;
+
+  animation:
+  float 5s infinite ease-in-out;
+
+  pointer-events:none;
+
+}
+
+
+.star{
+
+  top:15%;
+  left:10%;
+
+}
+
+
+.heart{
+
+  top:20%;
+  right:10%;
+
+  animation-delay:1s;
+
+}
+
+
+.flower{
+
+  bottom:20%;
+  left:12%;
+
+  animation-delay:2s;
+
+}
+
+
+.spark{
+
+  bottom:15%;
+  right:12%;
+
+  animation-delay:3s;
+
+}
+
+
+@keyframes float{
+
+  0%,100%{
+
+    transform:
+    translateY(0);
+
+  }
+
+  50%{
+
+    transform:
+    translateY(-20px);
+
+  }
+
+}
+
+
+
+/* MOBILE */
+@media(max-width:768px){
+
+  .nav-links{
+
+    position:absolute;
+
+    top:70px;
+    left:50%;
+
+    transform:
+    translateX(-50%);
+
+    background:
+    var(--pink-100);
+
+    flex-direction:column;
+
+    width:220px;
+
+    display:none;
+
+    align-items:center;
+
+    padding:20px 0;
+
+    border-radius:15px;
+
+  }
+
+
+  .nav-links.active{
+
+    display:flex;
+
+  }
+
+
+  .menu-toggle{
+
+    display:block;
+
+  }
+
+}

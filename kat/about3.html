@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- HANDWRITTEN FONT -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Caveat:wght@700&display=swap" rel="stylesheet">
+
+  <title>About Me</title>
+
+  <link rel="stylesheet" href="about.css">
+</head>
+<body>
+
+
+<!-- FLOATING DECORATIONS -->
+<div class="sticker star">⭐</div>
+<div class="sticker heart">💖</div>
+<div class="sticker flower">🌸</div>
+<div class="sticker spark">✨</div>
+
+
+<header>
+
+  <nav class="navbar">
+
+    <div class="logo">MyPortfolio</div>
+
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="about.html">About Me</a></li>
+      <li><a href="skill.html">Skills</a></li>
+    </ul>
+
+
+    <div class="menu-toggle" id="menu-toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+  </nav>
+
+</header>
+
+
+
+<section class="about-section">
+
+  <!-- TORN PAPER CARD -->
+  <div class="paper-card">
+
+    <img src="pics/25.jpeg" alt="">
+
+
+    <h1>Career Goals and Interests👩🏻‍✈️</h1>
+
+
+    <p>
+I am from Angeles City, Pampanga, and I am currently pursuing a Bachelor of Science in Office Administration at Clark College of Science and Technology. Alongside my academic journey, I have gained valuable work experience that has helped me develop both my professional and interpersonal skills.
+<br><br>
+I worked as a service crew member at Hansik, where I was responsible for handling customer service, supporting food preparation, and assisting in the day-to-day operations of a fast-paced restaurant environment. This experience strengthened my ability to communicate effectively with customers, work efficiently under pressure, and maintain a high level of service quality.
+<br><br>
+In addition, I also worked as an assistant teacher at Angeles Liplin School. In this role, I helped teach children basic English language skills and supported them in their daily school activities. This experience allowed me to develop patience, adaptability, and strong communication skills, especially when working with young learners.
+<br><br>
+These experiences, combined with my academic background, have helped shape me into a responsible, hardworking, and goal-oriented individual. They have also prepared me to handle different types of responsibilities and challenges in both professional and community settings.
+  </div>
+
+</section>
+
+
+
+<div class="pagination">
+
+  <a href="about.html">1</a>
+  <a href="about2.html">2</a>
+  <a href="about3.html"class="active">3</a>
+
+</div>
+
+
+
+<script>
+
+const toggle=document.getElementById("menu-toggle");
+const nav=document.querySelector(".nav-links");
+
+toggle.onclick=()=>{
+
+  nav.classList.toggle("active");
+  toggle.classList.toggle("open");
+
+};
+
+</script>
+
+</body>
+</html>
